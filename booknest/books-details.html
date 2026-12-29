@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Details | BookNest</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        .details-container {
+            padding: 65px 7%;
+            min-height: 65vh;
+        }
+
+        .details-card {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 55px;
+            max-width: 1000px;
+            margin: auto;
+            align-items: start;
+        }
+
+        .details-cover {
+            width: 100%;
+            max-height: 430px;
+            object-fit: contain;
+            background: #eeeae0;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .details-info h1 {
+            font-family: "Playfair Display", serif;
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        .details-info p {
+            margin: 12px 0;
+            color: #68746c;
+        }
+
+        .details-info strong {
+            color: #183d32;
+        }
+
+        .details-back {
+            display: inline-block;
+            margin-bottom: 30px;
+            color: #b1813e;
+        }
+
+        .details-loading {
+            text-align: center;
+            padding: 60px;
+        }
+
+        @media (max-width: 700px) {
+            .details-card {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .details-cover {
+                max-width: 260px;
+                margin: auto;
+            }
+
+            .details-info h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            BookNest<span class="dot">.</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html">Explore</a></li>
+            <li><a href="index.html#categories">Categories</a></li>
+            <li><a href="index.html#about">About</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <a href="wishlist.html" class="wishlist-link">♡ Wishlist</a>
+            <a href="login.html" class="login-btn">Login</a>
+        </div>
+    </nav>
+
+    <main class="details-container">
+
+        <a href="explore.html" class="details-back">
+            ← Back to Explore
+        </a>
+
+        <div id="bookDetails">
+            <p class="details-loading">Loading book details...</p>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <a href="index.html" class="logo">
+            BookNest<span class="dot">.</span>
+        </a>
+
+        <p>Your little corner of the reading universe.</p>
+
+        <p class="copyright">© 2026 BookNest. All rights reserved.</p>
+    </footer>
+
+    <script type="module" src="js/book-details.js"></script>
+
+</body>
+</html>

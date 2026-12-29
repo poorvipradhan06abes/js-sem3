@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Wishlist | BookNest</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        .wishlist-header {
+            text-align: center;
+            padding: 60px 7% 30px;
+        }
+
+        .wishlist-header h1 {
+            font-family: "Playfair Display", serif;
+            font-size: 42px;
+        }
+
+        .wishlist-header p {
+            color: #7b827b;
+        }
+
+        .wishlist-content {
+            min-height: 400px;
+        }
+
+        .remove-btn {
+            margin-top: 12px;
+            background: #183d32;
+            color: white;
+            border: none;
+            padding: 9px 15px;
+            border-radius: 4px;
+        }
+
+        .remove-btn:hover {
+            background: #b1813e;
+        }
+
+        .empty-wishlist {
+            text-align: center;
+            padding: 50px 10px;
+            color: #7b827b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            BookNest<span class="dot">.</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html">Explore</a></li>
+            <li><a href="index.html#categories">Categories</a></li>
+            <li><a href="index.html#about">About</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <a href="wishlist.html" class="wishlist-link active">♡ Wishlist</a>
+            <a href="login.html" class="login-btn">Login</a>
+        </div>
+
+    </nav>
+
+    <header class="wishlist-header">
+
+        <p class="subtitle">YOUR PERSONAL COLLECTION</p>
+
+        <h1>My Wishlist ♡</h1>
+
+        <p>All the books you love, saved in one place.</p>
+
+    </header>
+
+    <section class="section wishlist-content">
+
+        <div class="section-heading">
+            <h2>Saved Books</h2>
+            <p>Your favourite books are waiting for you.</p>
+        </div>
+
+        <div class="book-grid" id="wishlistGrid">
+
+            <p>Loading wishlist...</p>
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+
+        <a href="index.html" class="logo">
+            BookNest<span class="dot">.</span>
+        </a>
+
+        <p>Your little corner of the reading universe.</p>
+
+        <p class="copyright">
+            © 2026 BookNest. All rights reserved.
+        </p>
+
+    </footer>
+
+    <script type="module" src="js/wishlist.js"></script>
+
+</body>
+</html>

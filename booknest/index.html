@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookNest | Your Reading Destination</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <span class="logo-icon">B</span>
+            BookNest<span class="dot">.</span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="explore.html">Explore</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="wishlist.html" class="wishlist-link">
+                ♡ Wishlist
+            </a>
+
+            <a href="login.html" class="login-btn">
+                Sign In
+            </a>
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="subtitle">
+                A WORLD OF STORIES AWAITS
+            </p>
+
+            <h1>
+                Find Your Next
+                <span>Great Read.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover thousands of books, explore new authors
+                and find stories that inspire your imagination.
+            </p>
+
+            <form class="search-box" id="searchForm">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search books, authors..."
+    >
+    <button type="submit">Search</button>
+</form>
+            <p class="hero-note">
+                ✦ Your next favourite book is waiting.
+            </p>
+
+        </div>
+
+
+        <div class="hero-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=900"
+                alt="Beautiful library"
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORIES SECTION -->
+    <section class="categories section" id="categories">
+
+        <div class="section-heading">
+
+            <p class="subtitle">EXPLORE YOUR INTERESTS</p>
+
+            <h2>Browse by Category</h2>
+
+            <p>
+                Find books according to your interests.
+            </p>
+
+        </div>
+
+
+        <div class="category-grid">
+
+            <button class="category-card" data-query="fiction">
+                <span>📖</span>
+                <h3>Fiction</h3>
+                <p>Stories and imagination</p>
+            </button>
+
+            <button class="category-card" data-query="romance">
+                <span>♡</span>
+                <h3>Romance</h3>
+                <p>Love and relationships</p>
+            </button>
+
+            <button class="category-card" data-query="science">
+                <span>✧</span>
+                <h3>Science</h3>
+                <p>Discover and learn</p>
+            </button>
+
+            <button class="category-card" data-query="history">
+                <span>⌛</span>
+                <h3>History</h3>
+                <p>Explore the past</p>
+            </button>
+
+            <button class="category-card" data-query="mystery">
+                <span>◈</span>
+                <h3>Mystery</h3>
+                <p>Secrets and suspense</p>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURED BOOKS SECTION -->
+    <section class="section featured" id="featured">
+    <div class="section-heading">
+        <h2>Featured Books</h2>
+        <p>Discover your next favourite read.</p>
+    </div>
+
+    <div class="book-grid" id="bookGrid">
+        <p>Loading books...</p>
+    </div>
+</section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
+
+        <div class="about-content">
+
+            <p class="subtitle">THE BOOKNEST EXPERIENCE</p>
+
+            <h2>
+                More Than Books.
+                <br>
+                A Place To Belong.
+            </h2>
+
+            <p>
+                BookNest brings readers and stories together.
+                Discover something new, save your favourites
+                and create your own personal reading world.
+            </p>
+
+            <a href="explore.html" class="about-btn">
+                Start Exploring →
+            </a>
+
+        </div>
+
+        <div class="about-decoration">
+            "
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <h2>BookNest.</h2>
+
+        <p>Where Every Story Finds a Home.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore</a>
+            <a href="wishlist.html">Wishlist</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 BookNest. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script type="module" src="js/main.js"></script>
+
+</body>
+
+</html>
